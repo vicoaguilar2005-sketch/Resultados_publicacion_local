@@ -1,0 +1,37 @@
+Captura 20261215_155949_S01 | vision camara_corregida.csv | masa 0.0 g | completo True | comandos medidos 276
+
+=== HISTERESIS: llegada a a* desde 6 inicios (a* +- delta en un motor), 3 repeticiones
+obj | n | dispersion total (dist. a la media) mediana / max cm | std por eje (f,i,z) | pos real a* (mediana) | error pos max (pulsos)
+A | 18 | 0.87 / 1.63 | [0.09, 0.72, 0.61] | [949, 1493, 1491] | [3, 7, 9]
+    motor 1: llegar desde +delta vs -delta -> diferencia 1.39 cm (f,i,z [-0.06, -0.09, -1.39])
+    motor 2: llegar desde +delta vs -delta -> diferencia 1.06 cm (f,i,z [0.23, -1.01, 0.26])
+    motor 3: llegar desde +delta vs -delta -> diferencia 1.66 cm (f,i,z [0.07, 1.45, -0.81])
+    repetibilidad dentro de cada inicio (dist. media a su media): 0.25 cm
+B | 18 | 0.92 / 1.51 | [0.35, 0.61, 0.63] | [949, 2242, 1491] | [3, 10, 9]
+    motor 1: llegar desde +delta vs -delta -> diferencia 0.91 cm (f,i,z [0.23, 0.27, -0.84])
+    motor 2: llegar desde +delta vs -delta -> diferencia 1.20 cm (f,i,z [-0.55, -1.01, 0.35])
+    motor 3: llegar desde +delta vs -delta -> diferencia 1.22 cm (f,i,z [0.63, 1.03, -0.22])
+    repetibilidad dentro de cada inicio (dist. media a su media): 0.48 cm
+C | 18 | 0.92 / 2.32 | [0.74, 0.85, 0.35] | [1385, 2611, 775] | [6, 12, 8]
+    motor 1: llegar desde +delta vs -delta -> diferencia 1.54 cm (f,i,z [0.73, 1.35, 0.03])
+    motor 2: llegar desde +delta vs -delta -> diferencia 2.27 cm (f,i,z [-1.6, -1.58, 0.3])
+    motor 3: llegar desde +delta vs -delta -> diferencia 1.19 cm (f,i,z [0.55, 0.65, -0.84])
+    repetibilidad dentro de cada inicio (dist. media a su media): 0.23 cm
+
+=== JACOBIANO LOCAL medido: (p(+D) - p(-D)) / (2 D), cm por 1000 pulsos; 3 repeticiones por motor
+A: columnas (motor 1 | 2 | 3) = [[0.2, -0.7, -1.7], [0.4, -11.6, 12.9], [-1.8, 8.9, 14.8]]
+   sigma = [19.8, 14.61, 0.03] | s3/s1 = 0.002 | variacion entre repeticiones (rel.) por motor = [1.28, 0.11, 0.17]
+B: columnas (motor 1 | 2 | 3) = [[-0.3, -2.4, -0.9], [-4.1, -11.7, 3.5], [0.7, 12.8, 20.7]]
+   sigma = [24.75, 12.4, 0.27] | s3/s1 = 0.011 | variacion entre repeticiones (rel.) por motor = [0.92, 0.1, 0.05]
+C: columnas (motor 1 | 2 | 3) = [[-2.1, 3.4, -13.6], [-2.7, -2.9, -3.3], [8.3, 0.2, 20.2]]
+   sigma = [26.07, 5.26, 0.81] | s3/s1 = 0.031 | variacion entre repeticiones (rel.) por motor = [0.14, 0.41, 0.09]
+
+=== Prediccion del modelo (polinomio grado 3 con 203 puntos de 0g_20261125_182623) vs medido
+A: punta medida [47.7, 2.4, 30.8] vs modelo [49.2, -0.7, 29.0] | s3/s1 modelo 0.003 | error relativo por columna [2.19, 0.15, 0.45] | angulo [24.0, 8.0, 24.0] grados
+B: punta medida [45.6, -10.2, 33.5] vs modelo [46.1, -12.5, 36.2] | s3/s1 modelo 0.002 | error relativo por columna [2.76, 0.55, 0.16] | angulo [87.0, 9.0, 9.0] grados
+C: punta medida [38.2, -19.0, 19.3] vs modelo [38.8, -22.4, 18.6] | s3/s1 modelo 0.032 | error relativo por columna [0.44, 2.8, 0.2] | angulo [16.0, 21.0, 9.0] grados
+
+=== Prediccion del modelo (polinomio grado 3 con 144 puntos de 20261207_165514_S01_referencia) vs medido
+A: punta medida [47.7, 2.4, 30.8] vs modelo [50.2, 4.5, 28.9] | s3/s1 modelo 0.013 | error relativo por columna [0.51, 0.18, 0.33] | angulo [29.0, 10.0, 19.0] grados
+B: punta medida [45.6, -10.2, 33.5] vs modelo [49.5, -6.1, 35.4] | s3/s1 modelo 0.002 | error relativo por columna [1.47, 0.3, 0.21] | angulo [101.0, 2.0, 6.0] grados
+C: punta medida [38.2, -19.0, 19.3] vs modelo [43.9, -15.7, 20.3] | s3/s1 modelo 0.022 | error relativo por columna [0.19, 2.54, 0.23] | angulo [9.0, 17.0, 10.0] grados

@@ -1,0 +1,27 @@
+Carpeta: C:\Users\david\Downloads\rl_brazo2\alcances\0g_20261215_175857
+Masa 0 g (modelo_brazo2_0g.json) | objetivos: 9 | modos: ['rl']
+Vista en vivo: http://localhost:5000
+Calibrando vision...
+ * Serving Flask app 'vision_v4'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.48.92.190:5000
+Press CTRL+C to quit
+Puerto automatico: COM9 (USB-SERIAL CH340 (COM9))
+Firmware: INFO mover_3_motores_v5 PLACA=ESP32 LIM_MIN=0,0,0 LIM_MAX=1900,3000,3000 VEL=300 ACC=20 PERIODO_MS=0 | servos {'volt': [11.8, 11.8, 11.7], 'temp': [37, 34, 34]}
+  objetivo 0 ([39.1, -18.4, 19.5]) rl     : EXITO     en  9 pasos, dist final 0.89 cm, 6.9 s
+  objetivo 1 ([47.5, 2.1, 31.7]) rl     : EXITO     en  2 pasos, dist final 0.74 cm, 1.5 s
+  objetivo 2 ([39.1, -18.4, 19.5]) rl     : EXITO     en 13 pasos, dist final 0.67 cm, 9.3 s
+  objetivo 3 ([39.1, -18.4, 19.5]) rl     : EXITO     en 12 pasos, dist final 0.78 cm, 8.8 s
+  objetivo 4 ([45.3, -9.9, 36.9]) rl     : EXITO     en  9 pasos, dist final 0.71 cm, 6.8 s
+  objetivo 5 ([47.5, 2.1, 31.7]) rl     : EXITO     en  3 pasos, dist final 0.68 cm, 2.1 s
+  objetivo 6 ([45.3, -9.9, 36.9]) rl     : EXITO     en 11 pasos, dist final 0.69 cm, 8.2 s
+  objetivo 7 ([47.5, 2.1, 31.7]) rl     : EXITO     en  4 pasos, dist final 0.93 cm, 2.7 s
+  objetivo 8 ([45.3, -9.9, 36.9]) rl     : EXITO     en  9 pasos, dist final 0.90 cm, 6.8 s
+Motores a (0, 0, 0) (despacio)...
+
+RESUMEN
+  rl     : 9 intentos, exito 100 %, dist final mediana 0.74 cm (max 0.93), <= 1.2 cm al final 100 %, pasos mediana 9
+Guardado en C:\Users\david\Downloads\rl_brazo2\alcances\0g_20261215_175857

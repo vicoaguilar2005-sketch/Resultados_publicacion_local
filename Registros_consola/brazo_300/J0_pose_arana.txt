@@ -1,0 +1,2 @@
+ArUco 4: x=65.0 cm  y=88.2 cm  yaw=84.0 deg  (298 cuadros)
+Diferencia con la referencia 0 g del 23-nov (25.7, 118.7, 0.6): dx=+39.3 cm dy=-30.5 cm dyaw=+83.4 deg

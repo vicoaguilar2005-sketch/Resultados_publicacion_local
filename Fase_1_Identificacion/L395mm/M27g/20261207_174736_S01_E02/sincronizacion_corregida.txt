@@ -1,0 +1,16 @@
+Carpeta /tmp/rec/20261207_174736_S01_E02 (captura_v5 2026-11-24)
+
+SERVOS: deriva del reloj de la placa -48 ppm (-0.112 s en toda la captura)
+  llegada por USB sobre la envolvente: mediana 1.4 ms, p99 5.2 ms, max 57 ms  <- error que tendria usar la hora de llegada
+
+CAMARA: ritmo constante de 16.77 ms por cuadro (59.65 fps)
+  llegada sobre la envolvente: mediana 0.4 ms, p99 0.9 ms, max 73 ms  <- error que tendria usar la hora de llegada
+  AVISO: la camara marco el tiempo en system_time (hora de llegada a Windows, sin metadatos de hardware): la latencia fija no se puede medir y se usa 0. Con los datasets del 20-nov (global_time) salio ~61 ms; para usarla: --lat-cam-ms 61
+
+RETRASO servo -> punta (regresion desplazada, error mediano de un polinomio de grado 3):
+  con la hora de llegada:     75 ms, error 1.46 cm
+  con los relojes ajustados:   75 ms, error 1.46 cm  <- retraso mecanico + lo que falte de latencia
+
+REMUESTREO: 117337 filas a 50 Hz (39.1 min); punta valida en 100.0 % de las filas (huecos de mas de 2.5 cuadros quedan vacios)
+Columnas: t (s desde el inicio), t_pc, cmd1-3 (comando vigente), pos/vel/carga/corr 1-3, vel_cmd, acc_cmd, x = frente, y = izquierda, z (cm, marco de la arana), cam_valida, segmento, clase
+Los tiempos NO tienen restado el retraso mecanico (~75 ms): es dinamica del brazo.

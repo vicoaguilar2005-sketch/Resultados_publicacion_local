@@ -1,0 +1,262 @@
+{
+ "version": "captura_v5 2026-11-24",
+ "brazo": "brazo 2 (39.5 cm)",
+ "masa_g": 27.0,
+ "simulado": false,
+ "guion": "guion_v5.csv",
+ "guion_sha1": "56349d781f40",
+ "parametros_guion": {
+  "version": "generar_guion_v5 2026-11-24",
+  "semilla": 2411,
+  "filas": 5293,
+  "frontera": "C:\\Users\\alexp\\Downloads\\captura_brazo2_v5\\captura_brazo2_v5\\exploracion_v5\\20261125_145232\\frontera_v5.json",
+  "frontera_simulada": false,
+  "por_clase": {
+   "escalones": 25,
+   "estatico": 390,
+   "suave": 4800,
+   "p2p_dinamico": 34,
+   "repeticion": 40
+  },
+  "valores_unicos_estaticos": [
+   350,
+   355,
+   358
+  ],
+  "fraccion_caja_aceptada_pct": 50.0,
+  "acercados_a_zona_segura": {
+   "escalones": 0,
+   "referencias": 0,
+   "suave": 1247
+  },
+  "transitos": {
+   "insertados": 4,
+   "camino_inseguro_sin_arreglo": 6
+  },
+  "base": [
+   950,
+   1500,
+   1500
+  ],
+  "referencias": [
+   [
+    950,
+    1500,
+    1500
+   ],
+   [
+    380,
+    2400,
+    2400
+   ],
+   [
+    1520,
+    600,
+    600
+   ],
+   [
+    570,
+    2700,
+    900
+   ],
+   [
+    570,
+    900,
+    2700
+   ]
+  ],
+  "duracion_estimada_min": 40.1,
+  "duracion_por_segmento_min": {
+   "0": 1.3,
+   "1": 29.9,
+   "2": 2.0,
+   "3": 2.0,
+   "4": 2.0,
+   "5": 2.9
+  },
+  "rayos_completos_sin_llegar_a_1": [],
+  "parametros": {
+   "frontera": "C:\\Users\\alexp\\Downloads\\captura_brazo2_v5\\captura_brazo2_v5\\exploracion_v5\\20261125_145232\\frontera_v5.json",
+   "permitir_simulada": false,
+   "salida": "guion_v5.csv",
+   "semilla": 2411,
+   "minimos": [
+    0,
+    0,
+    0
+   ],
+   "maximos": [
+    1900,
+    3000,
+    3000
+   ],
+   "margen": 0.9,
+   "k_vecinos": 4,
+   "n_estaticos": 360,
+   "pausa": 1.5,
+   "cada_ref": 12,
+   "n_repetir": 40,
+   "seg_suave": 120.0,
+   "seg_p2p": 120.0,
+   "base": [
+    950,
+    1500,
+    1500
+   ],
+   "vel_max": 900,
+   "acc_max": 50,
+   "f_max_suave": 0.2,
+   "amp_suave": 0.95,
+   "amp_comun": 0.25
+  }
+ },
+ "desde_indice": 0,
+ "parametros": {
+  "port": "COM9",
+  "masa_g": 27.0,
+  "guion": "guion_v5.csv",
+  "parametros_guion": "C:\\Users\\david\\Downloads\\captura_brazo2_v5\\guion_v5_parametros.json",
+  "periodo_ms": 20,
+  "minimos": [
+   0,
+   0,
+   0
+  ],
+  "maximos": [
+   1900,
+   3000,
+   3000
+  ],
+  "final": [
+   0,
+   0,
+   0
+  ],
+  "tol_llegada": 50,
+  "volt_min": 10.5,
+  "timeout_llegada": 20.0,
+  "desde_indice": 0,
+  "solo_segundos": 0,
+  "max_reconexiones": 10,
+  "carga_max": 850,
+  "lineas_sobrecarga": 15,
+  "espera_camara": 30.0,
+  "ancho": 848,
+  "alto": 480,
+  "fps": 60,
+  "prioridad_ae": 0,
+  "exposicion": null,
+  "cada_aruco": 6,
+  "filtro_espacial": false,
+  "jpeg_hz": 8.0,
+  "sin_offset_id5": true,
+  "timeout_calibracion": 60.0,
+  "puerto_web": 5000,
+  "simular": false,
+  "sim_congelar_s": null,
+  "sim_sobrecarga_s": null
+ },
+ "inicio": "2026-12-07 17:47:36",
+ "camara": {
+  "info": {
+   "nombre": "RealSense D455",
+   "serie": "234322308430",
+   "firmware": "5.15.1",
+   "usb": "3.2"
+  },
+  "opciones": {
+   "auto_exposure_priority": 0.0,
+   "auto_exposicion": 1.0,
+   "exposicion": 156.0,
+   "ganancia": 64.0
+  },
+  "modo": [
+   848,
+   480,
+   60
+  ]
+ },
+ "vision": {
+  "version": "vision_v4 2026-11-23",
+  "H": [
+   [
+    0.03303538264127413,
+    -0.5664211726170861,
+    202.5913115436297
+   ],
+   [
+    -0.5255627213808982,
+    0.03035627165189054,
+    370.447628384208
+   ],
+   [
+    0.00010182701223393705,
+    0.0005557614958717446,
+    1.0
+   ]
+  ],
+  "plano_origen": [
+   -1.9775030978060812,
+   -8.551295226782917,
+   133.35004185990877
+  ],
+  "plano_normal": [
+   -0.018021593118873948,
+   -0.1946206648681718,
+   -0.9807130156104428
+  ],
+  "plano_rms_cm": 0.43524396644903673,
+  "z_offset_id5_cm": 0.0,
+  "pose_aruco4_inicial": {
+   "x": 0.7570026779174805,
+   "y": 1.128762836456299,
+   "yaw": 90.51746067107604
+  }
+ },
+ "firmware": "INFO mover_3_motores_v5 PLACA=ESP32 LIM_MIN=0,0,0 LIM_MAX=1900,3000,3000 VEL=300 ACC=20 PERIODO_MS=0",
+ "electrico_inicio": {
+  "volt": [
+   11.9,
+   12.0,
+   11.9
+  ],
+  "temp": [
+   37,
+   33,
+   34
+  ]
+ },
+ "hz_servo_inicio": 50,
+ "electrico_final": {
+  "volt": [
+   11.7,
+   11.7,
+   11.7
+  ],
+  "temp": [
+   38,
+   35,
+   36
+  ]
+ },
+ "fin": "2026-12-07 18:26:50",
+ "completo": true,
+ "ultimo_indice_hecho": 5292,
+ "filas_camara": 140197,
+ "filas_servos": 117391,
+ "filas_comandos": 5677,
+ "lineas_malas": 1,
+ "errores_arduino": 0,
+ "reconexiones": 0,
+ "pausas_camara": 0,
+ "flujo_camara": {
+  "recibidos": 140239,
+  "procesados": 140238,
+  "descartados": 0,
+  "errores": 0,
+  "reinicios": 0,
+  "ultimo_error": null,
+  "retraso_proc_ms_mediana": 4.2,
+  "retraso_proc_ms_p99": 6.3
+ }
+}

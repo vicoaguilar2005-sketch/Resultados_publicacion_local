@@ -1,0 +1,5 @@
+# PC de la camara: ademas de pc_camara.txt, para correr el RL del brazo (alcanzar_brazo2.py, Fase 2.2).
+# B2RES3_300000 se entreno con Python 3.13, SB3 2.9.2, PyTorch 2.15, Gymnasium 1.4.0.
+# Verificado el 17/12: con SB3 2.9.2 + PyTorch 2.16 (CPU) + NumPy 2.5.5 el checkpoint carga y predice (obs 25, accion 3).
+# pip instala torch y gymnasium como dependencias. No hace falta GPU.
+stable-baselines3==2.9.2

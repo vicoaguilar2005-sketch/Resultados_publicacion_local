@@ -1,0 +1,158 @@
+{
+ "version": "captura_v5 2026-11-24",
+ "brazo": "brazo 2 (39.5 cm)",
+ "masa_g": 27.0,
+ "simulado": false,
+ "guion": "guion_F2_395.csv",
+ "guion_sha1": "c62b57da3b0c",
+ "parametros_guion": null,
+ "desde_indice": 0,
+ "parametros": {
+  "port": "auto",
+  "masa_g": 27.0,
+  "guion": "guion_F2_395.csv",
+  "parametros_guion": null,
+  "periodo_ms": 20,
+  "minimos": [
+   0,
+   0,
+   0
+  ],
+  "maximos": [
+   1900,
+   3000,
+   3000
+  ],
+  "final": [
+   0,
+   0,
+   0
+  ],
+  "tol_llegada": 50,
+  "volt_min": 10.5,
+  "timeout_llegada": 20.0,
+  "desde_indice": 0,
+  "solo_segundos": 0,
+  "max_reconexiones": 10,
+  "carga_max": 850,
+  "lineas_sobrecarga": 15,
+  "espera_camara": 30.0,
+  "ancho": 848,
+  "alto": 480,
+  "fps": 60,
+  "prioridad_ae": 0,
+  "exposicion": null,
+  "cada_aruco": 6,
+  "filtro_espacial": false,
+  "jpeg_hz": 8.0,
+  "sin_offset_id5": true,
+  "timeout_calibracion": 60.0,
+  "puerto_web": 5000,
+  "simular": false,
+  "sim_congelar_s": null,
+  "sim_sobrecarga_s": null
+ },
+ "inicio": "2026-12-15 16:43:54",
+ "camara": {
+  "info": {
+   "nombre": "RealSense D455",
+   "serie": "234322308430",
+   "firmware": "5.15.1",
+   "usb": "3.2"
+  },
+  "opciones": {
+   "auto_exposure_priority": 0.0,
+   "auto_exposicion": 1.0,
+   "exposicion": 156.0,
+   "ganancia": 64.0
+  },
+  "modo": [
+   848,
+   480,
+   60
+  ]
+ },
+ "vision": {
+  "version": "vision_v4 2026-11-23",
+  "H": [
+   [
+    0.017829253474548477,
+    -0.5621996295233525,
+    210.70540277240167
+   ],
+   [
+    -0.5286043640342393,
+    0.04122659142198193,
+    355.4918147941214
+   ],
+   [
+    6.585097580442912e-05,
+    0.0005795995470584373,
+    1.0
+   ]
+  ],
+  "plano_origen": [
+   -9.286426517717116,
+   -6.942300109987266,
+   133.75186817962688
+  ],
+  "plano_normal": [
+   -0.005808257629468126,
+   -0.2018828041232096,
+   -0.9793924634908416
+  ],
+  "plano_rms_cm": 0.39989945317136794,
+  "z_offset_id5_cm": 0.0,
+  "pose_aruco4_inicial": {
+   "x": 0.692632122039795,
+   "y": 1.1474728965759278,
+   "yaw": 87.14007525853452
+  }
+ },
+ "firmware": "INFO mover_3_motores_v5 PLACA=ESP32 LIM_MIN=0,0,0 LIM_MAX=1900,3000,3000 VEL=300 ACC=20 PERIODO_MS=0",
+ "electrico_inicio": {
+  "volt": [
+   12.0,
+   12.0,
+   12.0
+  ],
+  "temp": [
+   37,
+   34,
+   35
+  ]
+ },
+ "hz_servo_inicio": 50,
+ "electrico_final": {
+  "volt": [
+   11.9,
+   12.0,
+   11.9
+  ],
+  "temp": [
+   38,
+   36,
+   36
+  ]
+ },
+ "fin": "2026-12-15 16:59:21",
+ "completo": true,
+ "ultimo_indice_hecho": 275,
+ "filas_camara": 54957,
+ "filas_servos": 45919,
+ "filas_comandos": 278,
+ "lineas_malas": 0,
+ "errores_arduino": 0,
+ "reconexiones": 0,
+ "pausas_camara": 0,
+ "flujo_camara": {
+  "recibidos": 55015,
+  "procesados": 55014,
+  "descartados": 0,
+  "errores": 0,
+  "reinicios": 0,
+  "ultimo_error": null,
+  "retraso_proc_ms_mediana": 11.6,
+  "retraso_proc_ms_p99": 15.0
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "version": "generar_guion_v4 2026-11-23",
+ "semilla": 2311,
+ "filas": 5287,
+ "por_clase": {
+  "escalones": 25,
+  "estatico": 390,
+  "suave": 4800,
+  "p2p_dinamico": 32,
+  "repeticion": 40
+ },
+ "valores_unicos_estaticos": [
+  356,
+  361,
+  358
+ ],
+ "estaticos_con_motor_flojo_pct": 7.2,
+ "referencias": [
+  [
+   1150,
+   1650,
+   1650
+  ],
+  [
+   640,
+   2460,
+   1110
+  ],
+  [
+   1660,
+   1110,
+   2460
+  ],
+  [
+   810,
+   1380,
+   2730
+  ],
+  [
+   470,
+   570,
+   570
+  ]
+ ],
+ "duracion_estimada_min": 38.3,
+ "duracion_por_segmento_min": {
+  "0": 1.2,
+  "1": 28.1,
+  "2": 2.0,
+  "3": 2.0,
+  "4": 2.0,
+  "5": 3.0
+ },
+ "parametros": {
+  "salida": "guion_v4.csv",
+  "semilla": 2311,
+  "minimos": [
+   0,
+   0,
+   0
+  ],
+  "maximos": [
+   2000,
+   3000,
+   3000
+  ],
+  "tension": [
+   300,
+   300,
+   300
+  ],
+  "max_comun": 1900,
+  "n_estaticos": 360,
+  "frac_floja": 0.08,
+  "pausa": 1.5,
+  "cada_ref": 12,
+  "n_repetir": 40,
+  "seg_suave": 120.0,
+  "seg_p2p": 120.0,
+  "base": [
+   1000,
+   1500,
+   1500
+  ]
+ }
+}

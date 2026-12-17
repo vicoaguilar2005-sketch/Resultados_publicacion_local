@@ -1,0 +1,36 @@
+Carpeta: /tmp/rec/20261215_155949_S01
+Version captura_v5 2026-11-24 | masa 0.0 g | simulado False | completo True | guion guion_F2_395.csv (c62b57da3b0c) desde el indice 0
+Reconexiones 0 | pausas por camara 0 | errores de la placa 0 | lineas malas 0
+Servos (inicio): voltaje [12.2, 12.2, 12.2] V, temperatura [28, 26, 25] C
+Servos (final): voltaje [12.1, 12.1, 12.1] V, temperatura [33, 32, 31] C
+
+CAMARA [848, 480, 60]: 54915 cuadros procesados en 920 s = 59.7 fps
+  intervalo: mediana 16.8 ms, p99 17.4 ms, max 39 ms
+  saltos en el numero de cuadro: 1 | descartados por atraso del proceso: 0 | errores 0 | reinicios 0
+  retraso llegada -> fin de proceso: mediana 4.6 ms, p99 7.7 ms
+  t_cam_ms repetidos: 26
+  punta detectada en 100.0 % de los cuadros; buscada en la ROI 100 %
+  area del blob mediana 265 px | pixeles de profundidad validos mediana 55 | MAD de profundidad mediana 1.0 mm
+  z: min 11.5, max 41.5 cm, z <= 0: 0
+  arana_x_cm: mediana 42.171, std 0.040, rango 42.044 a 42.292
+  arana_y_cm: mediana 76.276, std 0.022, rango 76.228 a 76.394
+  arana_yaw_deg: mediana 88.195, std 0.140, rango 87.935 a 88.499
+  edad de la pose del ArUco 4: mediana 35 ms, max 96 ms
+
+PLACA (ESP32): 45887 lineas en 918 s = 50.0 Hz
+  intervalo (reloj de la placa): mediana 20.0 ms, p99 20.1 ms, max 21 ms | huecos > 3 periodos: 0
+  reloj: deriva -71 ppm; retraso USB sobre el minimo mediana 1.9 ms
+  ID1: pos 2..1634, lecturas fallidas 0, carga -228..196
+  ID2: pos 2..2857, lecturas fallidas 0, carga -256..176
+  ID3: pos 1..1740, lecturas fallidas 0, carga -244..180
+
+COMANDOS: {'estatico': 276}
+  de llegada: 276, NO llegaron 0, repetidos por falla de camara 0
+
+RETRASO servo -> camara (regresion desplazada, toda la captura): 10 ms (error mediano 0.95 cm; con 0 ms 0.95 cm)
+
+PUNTOS ESTATICOS: 276, utiles 276 (>= 10 cuadros, std <= 1.0 cm, servos llegaron); utiles para el modelo (estaticos y repeticion) 276
+  cuadros por punto: mediana 78; dispersion de z mediana 0.13 cm; deriva dentro de la ventana mediana 0.08 cm
+
+MODELO RAPIDO (polinomio grado 3, validacion cruzada por punto): media 1.18, mediana 1.08, p90 2.16, max 2.86 cm (n=276)
+  por eje (mediana |error|): [0.26, 0.4, 0.62] cm (frente, izquierda, z)

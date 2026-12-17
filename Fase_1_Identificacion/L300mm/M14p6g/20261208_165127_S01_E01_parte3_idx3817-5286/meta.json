@@ -1,0 +1,130 @@
+{
+ "version": "captura_v4.1 2026-11-23",
+ "masa_g": 14.6,
+ "simulado": false,
+ "guion": "guion_v4.0_vel1200.csv",
+ "guion_sha1": "49962a48c0e6",
+ "desde_indice": 3817,
+ "parametros": {
+  "port": "auto",
+  "masa_g": 14.6,
+  "guion": "guion_v4.0_vel1200.csv",
+  "periodo_ms": 20,
+  "minimos": [
+   0,
+   0,
+   0
+  ],
+  "maximos": [
+   2000,
+   3000,
+   3000
+  ],
+  "final": [
+   550,
+   2500,
+   2500
+  ],
+  "tol_llegada": 20,
+  "timeout_llegada": 20.0,
+  "desde_indice": 3817,
+  "solo_segundos": 0,
+  "max_reconexiones": 10,
+  "carga_max": 850,
+  "lineas_sobrecarga": 15,
+  "espera_camara": 30.0,
+  "ancho": 848,
+  "alto": 480,
+  "fps": 60,
+  "prioridad_ae": 0,
+  "exposicion": null,
+  "cada_aruco": 6,
+  "filtro_espacial": false,
+  "jpeg_hz": 8.0,
+  "sin_offset_id5": true,
+  "timeout_calibracion": 60.0,
+  "puerto_web": 5000,
+  "simular": false,
+  "sim_congelar_s": null,
+  "sim_sobrecarga_s": null
+ },
+ "inicio": "2026-12-08 16:51:27",
+ "camara": {
+  "info": {
+   "nombre": "RealSense D455",
+   "serie": "234322308430",
+   "firmware": "5.15.1",
+   "usb": "3.2"
+  },
+  "opciones": {
+   "auto_exposure_priority": 0.0,
+   "auto_exposicion": 1.0,
+   "exposicion": 156.0,
+   "ganancia": 64.0
+  },
+  "modo": [
+   848,
+   480,
+   60
+  ]
+ },
+ "vision": {
+  "version": "vision_v4 2026-11-23",
+  "H": [
+   [
+    0.03012331543419231,
+    -0.5622820057116462,
+    207.62349548267355
+   ],
+   [
+    -0.5296468185483489,
+    0.03137241675998946,
+    361.0677804717082
+   ],
+   [
+    6.255023184821359e-05,
+    0.0005830588703811975,
+    1.0
+   ]
+  ],
+  "plano_origen": [
+   -6.98104138360906,
+   -5.670050646451726,
+   133.90338411639897
+  ],
+  "plano_normal": [
+   -0.00354057243879824,
+   -0.20597021567834245,
+   -0.9785518558565114
+  ],
+  "plano_rms_cm": 0.3584671306627221,
+  "z_offset_id5_cm": 0.0,
+  "pose_aruco4_inicial": {
+   "x": 0.6500483322143554,
+   "y": 0.8818152809143067,
+   "yaw": 83.82449331428018
+  }
+ },
+ "firmware": "INFO mover_3_motores_v4 PLACA=UNO R4 LIM_MIN=0,0,0 LIM_MAX=2000,3000,3000 VEL=500 ACC=50 PERIODO_MS=0",
+ "hz_servo_inicio": 49,
+ "fin": "2026-12-08 16:56:00",
+ "completo": true,
+ "ultimo_indice_hecho": 5286,
+ "filas_camara": 15982,
+ "filas_servos": 13259,
+ "filas_comandos": 1504,
+ "lineas_malas": 0,
+ "errores_arduino": 0,
+ "reconexiones": 0,
+ "pausas_camara": 0,
+ "flujo_camara": {
+  "recibidos": 16040,
+  "procesados": 16039,
+  "descartados": 0,
+  "errores": 0,
+  "reinicios": 0,
+  "ultimo_error": null,
+  "retraso_proc_ms_mediana": 2.9,
+  "retraso_proc_ms_p99": 4.6
+ }
+}

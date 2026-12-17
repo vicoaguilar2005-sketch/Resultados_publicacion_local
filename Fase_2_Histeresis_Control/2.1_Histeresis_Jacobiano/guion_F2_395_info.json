@@ -1,0 +1,34 @@
+{
+ "semilla": 20261215,
+ "objetivos": {
+  "A": [
+   950,
+   1500,
+   1500
+  ],
+  "B": [
+   950,
+   2250,
+   1500
+  ],
+  "C": [
+   1390,
+   2621,
+   781
+  ]
+ },
+ "delta_histeresis": 250,
+ "delta_jacobiano": 150,
+ "referencia": [
+  0,
+  0,
+  0
+ ],
+ "vel_acc": [
+  500,
+  50
+ ],
+ "comandos": 276,
+ "visitas_histeresis": 54,
+ "nota": "objetivos propuestos por el asistente a partir de poses reales del 07/12; validar con el equipo investigador"
+}

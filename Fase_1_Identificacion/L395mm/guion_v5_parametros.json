@@ -1,0 +1,105 @@
+{
+ "version": "generar_guion_v5 2026-11-24",
+ "semilla": 2411,
+ "filas": 5293,
+ "frontera": "C:\\Users\\alexp\\Downloads\\captura_brazo2_v5\\captura_brazo2_v5\\exploracion_v5\\20261125_145232\\frontera_v5.json",
+ "frontera_simulada": false,
+ "por_clase": {
+  "escalones": 25,
+  "estatico": 390,
+  "suave": 4800,
+  "p2p_dinamico": 34,
+  "repeticion": 40
+ },
+ "valores_unicos_estaticos": [
+  350,
+  355,
+  358
+ ],
+ "fraccion_caja_aceptada_pct": 50.0,
+ "acercados_a_zona_segura": {
+  "escalones": 0,
+  "referencias": 0,
+  "suave": 1247
+ },
+ "transitos": {
+  "insertados": 4,
+  "camino_inseguro_sin_arreglo": 6
+ },
+ "base": [
+  950,
+  1500,
+  1500
+ ],
+ "referencias": [
+  [
+   950,
+   1500,
+   1500
+  ],
+  [
+   380,
+   2400,
+   2400
+  ],
+  [
+   1520,
+   600,
+   600
+  ],
+  [
+   570,
+   2700,
+   900
+  ],
+  [
+   570,
+   900,
+   2700
+  ]
+ ],
+ "duracion_estimada_min": 40.1,
+ "duracion_por_segmento_min": {
+  "0": 1.3,
+  "1": 29.9,
+  "2": 2.0,
+  "3": 2.0,
+  "4": 2.0,
+  "5": 2.9
+ },
+ "rayos_completos_sin_llegar_a_1": [],
+ "parametros": {
+  "frontera": "C:\\Users\\alexp\\Downloads\\captura_brazo2_v5\\captura_brazo2_v5\\exploracion_v5\\20261125_145232\\frontera_v5.json",
+  "permitir_simulada": false,
+  "salida": "guion_v5.csv",
+  "semilla": 2411,
+  "minimos": [
+   0,
+   0,
+   0
+  ],
+  "maximos": [
+   1900,
+   3000,
+   3000
+  ],
+  "margen": 0.9,
+  "k_vecinos": 4,
+  "n_estaticos": 360,
+  "pausa": 1.5,
+  "cada_ref": 12,
+  "n_repetir": 40,
+  "seg_suave": 120.0,
+  "seg_p2p": 120.0,
+  "base": [
+   950,
+   1500,
+   1500
+  ],
+  "vel_max": 900,
+  "acc_max": 50,
+  "f_max_suave": 0.2,
+  "amp_suave": 0.95,
+  "amp_comun": 0.25
+ }
+}

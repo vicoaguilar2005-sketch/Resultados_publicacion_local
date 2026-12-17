@@ -1,0 +1,14 @@
+sesion,orden,etiqueta,region,masa_g,resultado,pasos,dist_final_cm,segundos,ox,oy,oz
+20261215_175857_S01_valida,0,C_desfavorable_r2,C,0.0,EXITO,9,0.894,6.9,39.1,-18.4,19.5
+20261215_175857_S01_valida,1,A_favorable_r1,A,0.0,EXITO,2,0.739,1.5,47.5,2.1,31.7
+20261215_175857_S01_valida,2,C_desfavorable_r1,C,0.0,EXITO,13,0.67,9.3,39.1,-18.4,19.5
+20261215_175857_S01_valida,3,C_desfavorable_r3,C,0.0,EXITO,12,0.779,8.8,39.1,-18.4,19.5
+20261215_175857_S01_valida,4,B_intermedia_r2,B,0.0,EXITO,9,0.709,6.8,45.3,-9.9,36.9
+20261215_175857_S01_valida,5,A_favorable_r3,A,0.0,EXITO,3,0.683,2.1,47.5,2.1,31.7
+20261215_175857_S01_valida,6,B_intermedia_r1,B,0.0,EXITO,11,0.688,8.2,45.3,-9.9,36.9
+20261215_175857_S01_valida,7,A_favorable_r2,A,0.0,EXITO,4,0.928,2.7,47.5,2.1,31.7
+20261215_175857_S01_valida,8,B_intermedia_r3,B,0.0,EXITO,9,0.9,6.8,45.3,-9.9,36.9
+20261215_180402_S01_incompleta_4de9,0,A_favorable_r3,A,14.6,TIMEOUT,60,1.641,33.9,46.9,1.8,27.2
+20261215_180402_S01_incompleta_4de9,1,A_favorable_r1,A,14.6,TIMEOUT,60,1.546,35.8,46.9,1.8,27.2
+20261215_180402_S01_incompleta_4de9,2,C_desfavorable_r1,C,14.6,TIMEOUT,60,1.789,46.7,38.7,-17.8,18.0
+20261215_180402_S01_incompleta_4de9,3,B_intermedia_r1,B,14.6,TIMEOUT,60,1.221,37.0,45.5,-9.3,32.2

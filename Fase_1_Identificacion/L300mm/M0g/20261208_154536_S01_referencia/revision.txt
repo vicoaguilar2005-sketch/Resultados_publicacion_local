@@ -1,0 +1,41 @@
+Carpeta: C:\Users\david\Downloads\captura_v4_brazo_inicial\captura_v4\0g_20261208_154536
+Version captura_v4.1 2026-11-23 | masa 0.0 g | simulado False | completo False | guion guion_v4.0_vel1200.csv (49962a48c0e6) desde el indice 0
+Reconexiones 0 | pausas por camara 0 | errores Arduino 0 | lineas malas 0
+
+CAMARA [848, 480, 60]: 36952 cuadros procesados en 619 s = 59.7 fps
+  intervalo: mediana 16.8 ms, p99 17.3 ms, max 26 ms
+  saltos en el numero de cuadro: 0 | descartados por atraso del proceso: 6 | errores 0 | reinicios 0
+  retraso llegada -> fin de proceso: mediana 2.7 ms, p99 4.9 ms
+  t_cam_ms repetidos: 7
+  punta detectada en 100.0 % de los cuadros; buscada en la ROI 100 %
+  area del blob mediana 336 px | pixeles de profundidad validos mediana 67 | MAD de profundidad mediana 1.0 mm
+  z: min 16.0, max 43.0 cm, z <= 0: 0
+  arana_x_cm: mediana 64.732, std 0.103, rango 64.384 a 65.100
+  arana_y_cm: mediana 87.761, std 0.035, rango 87.621 a 87.894
+  arana_yaw_deg: mediana 84.029, std 0.232, rango 83.222 a 84.470
+  edad de la pose del ArUco 4: mediana 36 ms, max 92 ms
+
+ARDUINO: 30810 lineas en 617 s = 49.9 Hz
+  intervalo (reloj del Arduino): mediana 20.0 ms, p99 20.0 ms, max 22 ms | huecos > 3 periodos: 0
+  reloj: deriva +1080 ppm; retraso USB sobre el minimo mediana 6.5 ms
+  ID1: pos 2..1972, lecturas fallidas 0, carga -432..372
+  ID2: pos 2..2969, lecturas fallidas 0, carga -428..384
+  ID3: pos 2..2966, lecturas fallidas 0, carga -424..380
+
+COMANDOS: {'escalones': 25, 'estatico': 127}
+  de llegada: 152, NO llegaron 0, repetidos por falla de camara 0
+
+RETRASO servo -> camara (regresion desplazada, toda la captura): 30 ms (error mediano 0.96 cm; con 0 ms 0.98 cm)
+
+PUNTOS ESTATICOS: 152, utiles 152 (>= 10 cuadros, std <= 1.0 cm, servos llegaron)
+  cuadros por punto: mediana 78; dispersion de z mediana 0.12 cm; deriva dentro de la ventana mediana 0.16 cm
+
+HISTERESIS (poses de referencia, cada visita llega desde otro punto):
+  ref0 1150,1650,1650: 2 visitas, desvio max 0.53 cm, std por eje [0.03, 0.45, 0.27]
+  ref1 640,2460,1110: 2 visitas, desvio max 0.79 cm, std por eje [0.08, 0.64, 0.47]
+  ref2 1660,1110,2460: 2 visitas, desvio max 0.20 cm, std por eje [0.18, 0.07, 0.06]
+  ref3 810,1380,2730: 2 visitas, desvio max 0.40 cm, std por eje [0.03, 0.02, 0.4]
+  ref4 470,570,570: 1 visitas, desvio max 0.00 cm, std por eje [0.0, 0.0, 0.0]
+
+MODELO RAPIDO (polinomio grado 3, validacion cruzada por punto): media 1.34, mediana 1.11, p90 2.57, max 4.13 cm (n=127)
+  por eje (mediana |error|): [0.34, 0.74, 0.44] cm (frente, izquierda, z)

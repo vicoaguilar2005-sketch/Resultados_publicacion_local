@@ -1,0 +1,64 @@
+{
+ "version": "alcanzar_brazo2 v9 2026-11-27",
+ "args": {
+  "kit": "C:\\Users\\david\\Downloads\\rl_brazo2\\..\\captura_brazo2_v5",
+  "port": "auto",
+  "modo": "rl",
+  "modelo_rl": "C:\\Users\\david\\Downloads\\rl_brazo2\\modelos_brazo2\\B2RES3_300000.zip",
+  "masa": 0.0,
+  "objetivo": null,
+  "prueba": 0,
+  "objetivos_csv": "objetivos_F22_0g.csv",
+  "semilla": 11,
+  "inicio": [
+   0,
+   0,
+   0
+  ],
+  "final": [
+   0,
+   0,
+   0
+  ],
+  "tol_cm": 1.0,
+  "max_pasos": 60,
+  "paso_max": 120.0,
+  "max_espera": 1.0,
+  "asentar": 0.15,
+  "ventana": 0.12,
+  "carga_max": 700,
+  "carga_objetivo": 500,
+  "cocontraccion_max": 1.45,
+  "sin_antivaiven": false,
+  "via_lejos": false,
+  "via_z": [
+   26.0,
+   20.0,
+   15.0
+  ],
+  "via_rel": null,
+  "via_tol": 1.5,
+  "contacto": false,
+  "tol_contacto": 3.5,
+  "quieto_cm": 0.4,
+  "verificar_rojo": false,
+  "radio_verif": 4.0,
+  "deposito": false,
+  "esperar_cierre": 4.0,
+  "vel_lenta": [
+   250,
+   15
+  ],
+  "paso_lento": 60.0,
+  "asentar_deposito": 2.5,
+  "tol_deposito": 2.5,
+  "vision_v44": "C:\\Users\\david\\Downloads\\rl_brazo2\\..\\ROSpider_rl_obst_node\\vision_nuevo_espacio_udp_v44_deposito.py",
+  "via_pasos": 20,
+  "volt_min": 10.5,
+  "simular": false,
+  "sin_offset_id5": true,
+  "sin_mascara_id5": false
+ },
+ "firmware": "INFO mover_3_motores_v5 PLACA=ESP32 LIM_MIN=0,0,0 LIM_MAX=1900,3000,3000 VEL=300 ACC=20 PERIODO_MS=0",
+ "simulado": false
+}

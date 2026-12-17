@@ -1,0 +1,29 @@
+Carpeta: C:\Users\david\Downloads\rl_brazo2\alcances\0g_20261215_171659
+Masa 0 g (modelo_brazo2_0g.json) | objetivos: 9 | modos: ['rl']
+Vista en vivo: http://localhost:5000
+Calibrando vision...
+ * Serving Flask app 'vision_v4'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.48.92.190:5000
+Press CTRL+C to quit
+Puerto automatico: COM9 (USB-SERIAL CH340 (COM9))
+Firmware: INFO mover_3_motores_v5 PLACA=ESP32 LIM_MIN=0,0,0 LIM_MAX=1900,3000,3000 VEL=300 ACC=20 PERIODO_MS=0 | servos {'volt': [11.9, 11.9, 11.8], 'temp': [38, 34, 35]}
+127.0.0.1 - - [15/Dec/2026 17:17:15] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2026 17:17:15] "GET /video HTTP/1.1" 200 -
+  objetivo 0 ([59.9, -30.3, 19.5]) rl     : TIMEOUT   en 60 pasos, dist final 29.61 cm, 32.0 s
+  objetivo 1 ([68.6, -16.3, 36.9]) rl     : TIMEOUT   en 60 pasos, dist final 27.82 cm, 20.9 s
+  objetivo 2 ([59.9, -30.3, 19.5]) rl     : TIMEOUT   en 60 pasos, dist final 29.37 cm, 32.7 s
+  objetivo 3 ([59.9, -30.3, 19.5]) rl     : TIMEOUT   en 60 pasos, dist final 29.49 cm, 31.1 s
+  objetivo 4 ([71.2, 3.5, 31.7]) rl     : TIMEOUT   en 60 pasos, dist final 19.56 cm, 33.2 s
+  objetivo 5 ([71.2, 3.5, 31.7]) rl     : TIMEOUT   en 60 pasos, dist final 19.89 cm, 33.9 s
+  objetivo 6 ([68.6, -16.3, 36.9]) rl     : TIMEOUT   en 60 pasos, dist final 27.76 cm, 20.9 s
+  objetivo 7 ([68.6, -16.3, 36.9]) rl     : TIMEOUT   en 60 pasos, dist final 27.76 cm, 20.8 s
+  objetivo 8 ([71.2, 3.5, 31.7]) rl     : TIMEOUT   en 60 pasos, dist final 19.93 cm, 22.6 s
+Motores a (0, 0, 0) (despacio)...
+
+RESUMEN
+  rl     : 9 intentos, exito 0 %, dist final mediana 27.76 cm (max 29.61), <= 1.2 cm al final 0 %, pasos mediana 60
+Guardado en C:\Users\david\Downloads\rl_brazo2\alcances\0g_20261215_171659

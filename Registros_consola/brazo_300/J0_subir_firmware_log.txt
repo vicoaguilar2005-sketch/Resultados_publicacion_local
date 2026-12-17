@@ -1,0 +1,25 @@
+=== Subir mover_3_motores_v4 al UNO R4 WiFi (no mueve motores) === 
+arduino-cli  Versión: 1.6.0 Commit: 50a0e80da Fecha: 2026-11-10T15:30:44Z
+ID                  Instalado        Última           Nombre
+arduino:avr         1.8.8            1.8.8            Arduino AVR Boards
+arduino:esp32       2.0.18-arduino.5 2.0.18-arduino.5 Arduino ESP32 Boards
+arduino:renesas_uno 1.6.0            1.6.0            Arduino UNO R4 Boards
+esp32:esp32         3.3.12           3.3.12           esp32
+
+Puerto Protocolo Tipo              Nombre de la placa  FQBN                          Núcleo
+COM3   serial    Serial Port (USB) Arduino UNO R4 WiFi arduino:renesas_uno:unor4wifi arduino:renesas_uno
+COM4   serial    Serial Port       Unknown
+COM5   serial    Serial Port       Unknown
+
+--- COMPILAR 
+El Sketch usa 58160 bytes (22%) del espacio de almacenamiento de programa. El máximo es 262144 bytes.
+Las variables Globales usan 6880 bytes (20%) de la memoria dinámica, dejando 25888 bytes para las variables locales. El máximo es 32768 bytes.
+--- SUBIR a COM3 
+Erase flash
+
+Done in 0.001 seconds
+Write 58168 bytes to flash (15 pages)
+[                              ] 0% (0/15 pages)[==                            ] 6% (1/15 pages)[====                          ] 13% (2/15 pages)[======                        ] 20% (3/15 pages)[========                      ] 26% (4/15 pages)[==========                    ] 33% (5/15 pages)[============                  ] 40% (6/15 pages)[==============                ] 46% (7/15 pages)[================              ] 53% (8/15 pages)[==================            ] 60% (9/15 pages)[====================          ] 66% (10/15 pages)[======================        ] 73% (11/15 pages)[========================      ] 80% (12/15 pages)[==========================    ] 86% (13/15 pages)[============================  ] 93% (14/15 pages)[==============================] 100% (15/15 pages)
+Done in 3.664 seconds
+New upload port: COM3 (serial)
+SUBIDA OK 

@@ -1,0 +1,18 @@
+Carpeta: C:\Users\david\Downloads\rl_brazo2\alcances\SIM_0g_20261215_170637
+Masa 0 g (modelo_brazo2_0g.json) | objetivos: 9 | modos: ['rl']
+Calibrando vision...
+Firmware: INFO mover_3_motores_v5 PLACA=ESP32 SIMULADA LIM_MIN=0,0,0 LIM_MAX=1900,3000,3000 VEL=500 ACC=50 PERIODO_MS=0 | servos {'volt': [12.1, 12.0, 12.2], 'temp': [27, 28, 27]}
+  objetivo 0 ([59.9, -30.3, 19.5]) rl     : TIMEOUT   en 60 pasos, dist final 32.10 cm, 24.7 s
+  objetivo 1 ([68.6, -16.3, 36.9]) rl     : TIMEOUT   en 60 pasos, dist final 34.89 cm, 25.0 s
+  objetivo 2 ([59.9, -30.3, 19.5]) rl     : TIMEOUT   en 60 pasos, dist final 32.10 cm, 24.5 s
+  objetivo 3 ([59.9, -30.3, 19.5]) rl     : TIMEOUT   en 60 pasos, dist final 32.13 cm, 26.3 s
+  objetivo 4 ([71.2, 3.5, 31.7]) rl     : TIMEOUT   en 60 pasos, dist final 30.76 cm, 22.8 s
+  objetivo 5 ([71.2, 3.5, 31.7]) rl     : TIMEOUT   en 60 pasos, dist final 30.76 cm, 23.5 s
+  objetivo 6 ([68.6, -16.3, 36.9]) rl     : TIMEOUT   en 60 pasos, dist final 34.81 cm, 25.0 s
+  objetivo 7 ([68.6, -16.3, 36.9]) rl     : TIMEOUT   en 60 pasos, dist final 35.33 cm, 24.7 s
+  objetivo 8 ([71.2, 3.5, 31.7]) rl     : TIMEOUT   en 60 pasos, dist final 30.90 cm, 23.0 s
+Motores a (0, 0, 0) (despacio)...
+
+RESUMEN
+  rl     : 9 intentos, exito 0 %, dist final mediana 32.10 cm (max 35.33), <= 1.2 cm al final 0 %, pasos mediana 60
+Guardado en C:\Users\david\Downloads\rl_brazo2\alcances\SIM_0g_20261215_170637

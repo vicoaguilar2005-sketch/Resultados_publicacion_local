@@ -1,0 +1,45 @@
+Carpeta: /tmp/rec/20261207_174736_S01_E02
+Version captura_v5 2026-11-24 | masa 27.0 g | simulado False | completo True | guion guion_v5.csv (56349d781f40) desde el indice 0
+Reconexiones 0 | pausas por camara 0 | errores de la placa 0 | lineas malas 1
+Servos (inicio): voltaje [11.9, 12.0, 11.9] V, temperatura [37, 33, 34] C
+Servos (final): voltaje [11.7, 11.7, 11.7] V, temperatura [38, 35, 36] C
+
+CAMARA [848, 480, 60]: 140197 cuadros procesados en 2350 s = 59.7 fps
+  intervalo: mediana 16.8 ms, p99 17.2 ms, max 70 ms
+  saltos en el numero de cuadro: 6 | descartados por atraso del proceso: 0 | errores 0 | reinicios 0
+  retraso llegada -> fin de proceso: mediana 3.7 ms, p99 6.4 ms
+  t_cam_ms repetidos: 16
+  punta detectada en 100.0 % de los cuadros; buscada en la ROI 100 %
+  area del blob mediana 297 px | pixeles de profundidad validos mediana 61 | MAD de profundidad mediana 1.0 mm
+  z: min 5.7, max 44.8 cm, z <= 0: 0
+  arana_x_cm: mediana 46.113, std 0.022, rango 45.936 a 46.515
+  arana_y_cm: mediana 74.924, std 0.014, rango 74.816 a 75.115
+  arana_yaw_deg: mediana 90.693, std 0.031, rango 90.561 a 91.054
+  edad de la pose del ArUco 4: mediana 36 ms, max 131 ms
+
+PLACA (ESP32): 117391 lineas en 2348 s = 50.0 Hz
+  intervalo (reloj de la placa): mediana 20.0 ms, p99 20.1 ms, max 60 ms | huecos > 3 periodos: 0
+  reloj: deriva -47 ppm; retraso USB sobre el minimo mediana 1.6 ms
+  ID1: pos 2..1834, lecturas fallidas 0, carga -328..308
+  ID2: pos 2..2978, lecturas fallidas 0, carga -392..300
+  ID3: pos 2..2947, lecturas fallidas 0, carga -396..308
+
+COMANDOS: {'escalones': 25, 'estatico': 390, 'transito': 4, 'suave': 4800, 'p2p_dinamico': 34, 'repeticion': 40}
+  de llegada: 459, NO llegaron 0, repetidos por falla de camara 0
+
+RETRASO servo -> camara (regresion desplazada, toda la captura): 70 ms (error mediano 1.46 cm; con 0 ms 1.51 cm)
+
+PUNTOS ESTATICOS: 459, utiles 455 (>= 10 cuadros, std <= 1.0 cm, servos llegaron); utiles para el modelo (estaticos y repeticion) 430
+  cuadros por punto: mediana 78; dispersion de z mediana 0.15 cm; deriva dentro de la ventana mediana 0.07 cm
+
+HISTERESIS (poses de referencia, cada visita llega desde otro punto):
+  ref0 950,1500,1500: 6 visitas, desvio max 2.28 cm, std por eje [0.5, 0.65, 1.52]
+  ref1 380,2400,2400: 6 visitas, desvio max 2.71 cm, std por eje [0.27, 1.28, 0.62]
+  ref2 1520,600,600: 6 visitas, desvio max 1.30 cm, std por eje [0.23, 0.67, 0.58]
+  ref3 570,2700,900: 6 visitas, desvio max 2.65 cm, std por eje [0.29, 0.91, 0.93]
+  ref4 570,900,2700: 6 visitas, desvio max 1.51 cm, std por eje [0.52, 0.65, 0.72]
+
+DERIVA (mismos puntos y mismo orden, inicio vs final): media 0.90, mediana 0.72, p90 1.83, max 2.60 cm (n=40); sesgo [-0.21, 0.08, -0.45] cm
+
+MODELO RAPIDO (polinomio grado 3, validacion cruzada por punto): media 1.46, mediana 1.32, p90 2.47, max 4.87 cm (n=430)
+  por eje (mediana |error|): [0.39, 0.69, 0.7] cm (frente, izquierda, z)

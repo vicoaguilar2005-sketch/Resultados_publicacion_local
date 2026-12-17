@@ -1,0 +1,10 @@
+PUERTOS: 3
+  COM9 | USB-SERIAL CH340 (COM9) | VID=0x1a86 PID=0x7523 | USB VID:PID=1A86:7523 SER= LOCATION=1-2
+  COM4 | Standard Serial over Bluetooth link (COM4) | VID=None PID=None | BTHENUM\{00001101-0000-1000-8000-00805F9B34FB}_VID&00010075_PID&A013\7&350F357B&0&5CD33D8F6F74_C00000000
+  COM5 | Standard Serial over Bluetooth link (COM5) | VID=None PID=None | BTHENUM\{00001101-0000-1000-8000-00805F9B34FB}_LOCALMFG&0000\7&350F357B&0&000000000000_00000000
+--- COM9: preguntando I (DTR/RTS apagados)
+   ELEC: ELEC volt=122,122,122 temp=26,24,24 pos=3,3,2
+   respuesta: ['INFO mover_3_motores_v5 PLACA=ESP32 LIM_MIN=0,0,0 LIM_MAX=1900,3000,3000 VEL=500 ACC=50 PERIODO_MS=0']
+ARDUINO-CLI: ['C:\\Users\\david\\AppData\\Local\\Programs\\Arduino IDE\\resources\\app\\lib\\backend\\resources\\arduino-cli.exe']
+ESP32 core: ['C:\\Users\\david\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.12']
+SCServo lib: ['C:\\Users\\david\\OneDrive\\Documentos\\Arduino\\libraries\\SCServo']

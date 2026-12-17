@@ -1,0 +1,133 @@
+{
+ "version": "captura_v4.1 2026-11-23",
+ "masa_g": 14.6,
+ "simulado": false,
+ "guion": "guion_v4.0_vel1200.csv",
+ "guion_sha1": "49962a48c0e6",
+ "desde_indice": 0,
+ "parametros": {
+  "port": "auto",
+  "masa_g": 14.6,
+  "guion": "guion_v4.0_vel1200.csv",
+  "periodo_ms": 20,
+  "minimos": [
+   0,
+   0,
+   0
+  ],
+  "maximos": [
+   2000,
+   3000,
+   3000
+  ],
+  "final": [
+   550,
+   2500,
+   2500
+  ],
+  "tol_llegada": 20,
+  "timeout_llegada": 20.0,
+  "desde_indice": 0,
+  "solo_segundos": 0,
+  "max_reconexiones": 10,
+  "carga_max": 850,
+  "lineas_sobrecarga": 15,
+  "espera_camara": 30.0,
+  "ancho": 848,
+  "alto": 480,
+  "fps": 60,
+  "prioridad_ae": 0,
+  "exposicion": null,
+  "cada_aruco": 6,
+  "filtro_espacial": false,
+  "jpeg_hz": 8.0,
+  "sin_offset_id5": true,
+  "timeout_calibracion": 60.0,
+  "puerto_web": 5000,
+  "simular": false,
+  "sim_congelar_s": null,
+  "sim_sobrecarga_s": null
+ },
+ "inicio": "2026-12-08 16:35:37",
+ "camara": {
+  "info": {
+   "nombre": "RealSense D455",
+   "serie": "234322308430",
+   "firmware": "5.15.1",
+   "usb": "3.2"
+  },
+  "opciones": {
+   "auto_exposure_priority": 0.0,
+   "auto_exposicion": 1.0,
+   "exposicion": 156.0,
+   "ganancia": 64.0
+  },
+  "modo": [
+   848,
+   480,
+   60
+  ]
+ },
+ "vision": {
+  "version": "vision_v4 2026-11-23",
+  "H": [
+   [
+    0.03130539691223057,
+    -0.561714124142936,
+    206.8312765661994
+   ],
+   [
+    -0.5301159988670531,
+    0.03086646425905217,
+    361.57149529502624
+   ],
+   [
+    6.118230186562078e-05,
+    0.000590383962973715,
+    1.0
+   ]
+  ],
+  "plano_origen": [
+   -7.383719445610581,
+   -6.002577037370505,
+   133.88473995927336
+  ],
+  "plano_normal": [
+   -0.0032433033914788982,
+   -0.20445768793028155,
+   -0.9788700295898913
+  ],
+  "plano_rms_cm": 0.3734335681330112,
+  "z_offset_id5_cm": 0.0,
+  "pose_aruco4_inicial": {
+   "x": 0.648962106704712,
+   "y": 0.8821824645996095,
+   "yaw": 84.03371381931925
+  }
+ },
+ "firmware": "INFO mover_3_motores_v4 PLACA=UNO R4 LIM_MIN=0,0,0 LIM_MAX=2000,3000,3000 VEL=300 ACC=20 PERIODO_MS=0",
+ "hz_servo_inicio": 49,
+ "corte": {
+  "error": "OSError('el Arduino no manda lineas D desde hace 1.0 s')",
+  "indice": 3817
+ },
+ "ultimo_indice_hecho": 3816,
+ "filas_camara": 21146,
+ "filas_servos": 13946,
+ "filas_comandos": 3198,
+ "lineas_malas": 0,
+ "errores_arduino": 1,
+ "reconexiones": 1,
+ "pausas_camara": 0,
+ "flujo_camara": {
+  "recibidos": 21188,
+  "procesados": 21187,
+  "descartados": 0,
+  "errores": 0,
+  "reinicios": 0,
+  "ultimo_error": null,
+  "retraso_proc_ms_mediana": 4.7,
+  "retraso_proc_ms_p99": 6.8
+ },
+ "nota": "META RECONSTRUIDA el 2026-12-17 a partir de la parte siguiente: la parte 1 se corto por USB y no escribio meta.json"
+}

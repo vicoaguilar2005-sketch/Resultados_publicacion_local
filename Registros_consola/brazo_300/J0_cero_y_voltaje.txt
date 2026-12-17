@@ -1,0 +1,6 @@
+puerto COM3 | USB Serial Device (COM3) | VID=0x2341
+puerto COM4 | Standard Serial over Bluetooth link (COM4) | VID=None
+puerto COM5 | Standard Serial over Bluetooth link (COM5) | VID=None
+AVISO: la placa no respondio a I
+--- ANTES
+ERROR: algun servo no responde; NO se mueve nada. Revisa la alimentacion de los servos.

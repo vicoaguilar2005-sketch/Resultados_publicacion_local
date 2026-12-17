@@ -1,0 +1,51 @@
+$ revisar_captura_v4.py (sobre camara_corregida)
+Carpeta: /tmp/rec/20261208_163537_S01_E01_parte2_idx648-3816
+Version captura_v4.1 2026-11-23 | masa 14.6 g | simulado False | completo False | guion guion_v4.0_vel1200.csv (49962a48c0e6) desde el indice 648
+Reconexiones 1 | pausas por camara 0 | errores Arduino 1 | lineas malas 0 | CORTE {'error': "OSError('el Arduino no manda lineas D desde hace 1.0 s')", 'indice': 3817}
+
+CAMARA [848, 480, 60]: 21146 cuadros procesados en 354 s = 59.7 fps
+  intervalo: mediana 16.8 ms, p99 17.3 ms, max 27 ms
+  saltos en el numero de cuadro: 0 | descartados por atraso del proceso: 0 | errores 0 | reinicios 0
+  retraso llegada -> fin de proceso: mediana 3.8 ms, p99 6.6 ms
+  t_cam_ms repetidos: 3
+  punta detectada en 100.0 % de los cuadros; buscada en la ROI 100 %
+  area del blob mediana 332 px | pixeles de profundidad validos mediana 66 | MAD de profundidad mediana 1.0 mm
+  z: min 16.0, max 40.4 cm, z <= 0: 0
+  arana_x_cm: mediana 39.616, std 0.032, rango 39.534 a 39.710
+  arana_y_cm: mediana 58.589, std 0.008, rango 58.553 a 58.627
+  arana_yaw_deg: mediana 84.766, std 0.135, rango 84.555 a 85.351
+  edad de la pose del ArUco 4: mediana 36 ms, max 86 ms
+
+ARDUINO: 13946 lineas en 279 s = 50.0 Hz
+  intervalo (reloj del Arduino): mediana 20.0 ms, p99 20.1 ms, max 21 ms | huecos > 3 periodos: 0
+  reloj: deriva +1004 ppm; retraso USB sobre el minimo mediana 5.3 ms
+  ID1: pos 2..1955, lecturas fallidas 0, carga -508..488
+  ID2: pos 2..2986, lecturas fallidas 0, carga -532..464
+  ID3: pos 2..2977, lecturas fallidas 0, carga -492..472
+
+COMANDOS: {'suave': 3137, 'p2p_dinamico': 32}
+  de llegada: 0, NO llegaron 0, repetidos por falla de camara 0
+
+RETRASO servo -> camara (regresion desplazada, toda la captura): -0 ms (error mediano 3.47 cm; con 0 ms 3.47 cm)
+
+PUNTOS ESTATICOS: 0, utiles 0 (>= 10 cuadros, std <= 1.0 cm, servos llegaron)
+
+Escrito: /tmp/rec/20261208_163537_S01_E01_parte2_idx648-3816/revision.txt y estaticos.csv
+
+$ sincronizar_v4.py (sobre camara_corregida)
+Carpeta /tmp/rec/20261208_163537_S01_E01_parte2_idx648-3816 (captura_v4.1 2026-11-23)
+
+SERVOS: deriva del reloj del Arduino +1014 ppm (+0.283 s en toda la captura)
+  llegada por USB sobre la envolvente: mediana 4.1 ms, p99 8.6 ms, max 16 ms  <- error que tendria usar la hora de llegada
+
+CAMARA: ritmo constante de 16.77 ms por cuadro (59.65 fps)
+  llegada sobre la envolvente: mediana 0.2 ms, p99 0.7 ms, max 27 ms  <- error que tendria usar la hora de llegada
+  AVISO: la camara marco el tiempo en system_time (hora de llegada a Windows, sin metadatos de hardware): la latencia fija no se puede medir y se usa 0. Con los datasets del 20-nov (global_time) salio ~61 ms; para usarla: --lat-cam-ms 61
+
+RETRASO servo -> punta (regresion desplazada, error mediano de un polinomio de grado 3):
+  con la hora de llegada:     40 ms, error 3.46 cm
+  con los relojes ajustados:   40 ms, error 3.46 cm  <- retraso mecanico + lo que falte de latencia
+
+REMUESTREO: 13910 filas a 50 Hz (4.6 min); punta valida en 100.0 % de las filas (huecos de mas de 2.5 cuadros quedan vacios)
+Columnas: t (s desde el inicio), t_pc, cmd1-3 (comando vigente), pos/vel/carga/corr 1-3, vel_cmd, acc_cmd, x = frente, y = izquierda, z (cm, marco de la arana), cam_valida, segmento, clase
+Los tiempos NO tienen restado el retraso mecanico (~40 ms): es dinamica del brazo.

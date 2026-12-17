@@ -1,0 +1,49 @@
+$ revisar_captura_v5.py (sobre camara_corregida)
+Carpeta: /tmp/rec/20261207_165158_prueba_corta
+Version captura_v5 2026-11-24 | masa 0.0 g | simulado False | completo False | guion guion_v5.csv (56349d781f40) desde el indice 0
+Reconexiones 0 | pausas por camara 0 | errores de la placa 0 | lineas malas 0 | CORTE {'error': "RuntimeError('Un servo no responde (voltaje -1). Revisa cables, FE-URT-2 y alimentacion.')", 'indice': 0}
+Servos (inicio): voltaje [-1, -1, -1] V, temperatura [-1, -1, -1] C
+Servos (final): voltaje [-1, -1, -1] V, temperatura [-1, -1, -1] C
+
+CAMARA [848, 480, 60]: 923 cuadros procesados en 15 s = 59.7 fps
+  intervalo: mediana 16.8 ms, p99 17.5 ms, max 18 ms
+  saltos en el numero de cuadro: 0 | descartados por atraso del proceso: 2 | errores 0 | reinicios 0
+  retraso llegada -> fin de proceso: mediana 5.3 ms, p99 8.4 ms
+  t_cam_ms repetidos: 0
+  punta detectada en 100.0 % de los cuadros; buscada en la ROI 100 %
+  area del blob mediana 256 px | pixeles de profundidad validos mediana 54 | MAD de profundidad mediana 1.0 mm
+  z: min 15.6, max 16.6 cm, z <= 0: 0
+  arana_x_cm: mediana 44.932, std 0.024, rango 44.891 a 44.984
+  arana_y_cm: mediana 75.482, std 0.004, rango 75.473 a 75.491
+  arana_yaw_deg: mediana 90.222, std 0.066, rango 90.067 a 90.310
+  edad de la pose del ArUco 4: mediana 47 ms, max 84 ms
+
+PLACA (ESP32): 36 lineas en 11 s = 3.3 Hz
+  intervalo (reloj de la placa): mediana 303.0 ms, p99 503.6 ms, max 607 ms | huecos > 3 periodos: 35
+  reloj: deriva +59 ppm; retraso USB sobre el minimo mediana 0.7 ms
+  ID1: pos -1..-1, lecturas fallidas 36, carga -1..-1
+  ID2: pos -1..-1, lecturas fallidas 36, carga -1..-1
+  ID3: pos -1..-1, lecturas fallidas 36, carga -1..-1
+
+COMANDOS: {}
+  de llegada: 0, NO llegaron 0, repetidos por falla de camara 0
+Traceback (most recent call last):
+  File "/home/claude/k3n0nm/ciberfisicos-proyecto-final/modelos/brazo_395/captura/revisar_captura_v5.py", line 278, in <module>
+    main()
+    ~~~~^^
+  File "/home/claude/k3n0nm/ciberfisicos-proyecto-final/modelos/brazo_395/captura/revisar_captura_v5.py", line 176, in main
+    u = np.stack([np.interp(tc[sub] - tau, tsb, posb[:, i]) for i in range(3)], 1)
+                  ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py", line 1686, in interp
+    return interp_func(x, xp, fp, left, right)
+ValueError: array of sample points is empty
+
+$ sincronizar_v5.py (sobre camara_corregida)
+Traceback (most recent call last):
+  File "/home/claude/k3n0nm/ciberfisicos-proyecto-final/modelos/brazo_395/captura/sincronizar_v5.py", line 263, in <module>
+    main()
+    ~~~~^^
+  File "/home/claude/k3n0nm/ciberfisicos-proyecto-final/modelos/brazo_395/captura/sincronizar_v5.py", line 127, in main
+    v4 = 't_envio' in cmd[0]
+                      ~~~^^^
+IndexError: list index out of range
