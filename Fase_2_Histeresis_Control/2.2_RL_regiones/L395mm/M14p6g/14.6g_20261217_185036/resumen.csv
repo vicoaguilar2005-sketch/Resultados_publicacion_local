@@ -1,0 +1,6 @@
+objetivo_n,etiqueta,modo,masa_g,resultado,pasos,dist_final_cm,segundos,agarre,cuadros_verif,cuadros_rojo_cerca,ox,oy,oz
+0,B_intermedia_r3,rl,14.6,TIMEOUT,60,2.621,35.1,,0,0,45.5,-9.3,32.2
+1,B_intermedia_r2,rl,14.6,TIMEOUT,60,2.634,34.2,,0,0,45.5,-9.3,32.2
+2,C_desfavorable_r3,rl,14.6,TIMEOUT,60,1.617,38.6,,0,0,38.7,-17.8,18.0
+3,C_desfavorable_r2,rl,14.6,TIMEOUT,60,1.612,37.3,,0,0,38.7,-17.8,18.0
+4,A_favorable_r2,rl,14.6,TIMEOUT,60,1.226,35.3,,0,0,46.9,1.8,27.2
